@@ -1,0 +1,267 @@
+/* style.css */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#001a00,#003300,#006600);
+color:white;
+}
+
+/* Navbar */
+header{
+width:100%;
+padding:20px 50px;
+position:fixed;
+top:0;
+left:0;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+text-align:center;
+}
+
+.circle{
+width:45px;
+height:45px;
+border-radius:50%;
+background:linear-gradient(135deg,#00ff66,#008f3d);
+display:flex;
+justify-content:center;
+align-items:center;
+margin:auto;
+border:2px solid white;
+box-shadow:0 0 5px #00ff66,
+0 0 12.5px #00cc55;
+animation:pulse 2s infinite alternate;
+}
+
+.circle span{
+font-size:9px;
+font-weight:bold;
+color:white;
+text-shadow:0 0 3.75px white;
+letter-spacing:1px;
+}
+
+h1{
+margin-top:5px;
+font-size:7px;
+color:#00ff66;
+letter-spacing:1.25px;
+text-shadow:0 0 3px #00ff66;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+100%{transform:scale(2);}
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin:0 15px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:18px;
+transition:0.3s;
+}
+
+nav ul li  a:hover{
+color:#00ff66;
+text-shadow:0 0 10px #00ff66;
+}
+.skill{
+    color:#00ff66;
+text-shadow:0 0 10px #00ff66;
+}
+
+.whatsapp-float{
+padding:12px 25px;
+background:#00ff66;
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.4s;
+}
+
+.whatsapp-float:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00ff66;
+}
+
+/* Hero Section */
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:120px 50px;
+}
+
+.text{
+max-width:550px;
+}
+
+.text h1{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.text h1 span{
+color:#00ff66;
+text-shadow:0 0 20px#00ff66 ;
+}
+
+.text h3{
+font-size:28px;
+margin-bottom:15px;
+color:#99ff99;
+}
+
+.text p{
+font-size:18px;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+.image a{
+    text-decoration: none;
+    color: #00ff66;
+    font-size: 28px;
+    padding: 15px;
+width:320px;
+border-radius:32px;
+box-shadow:0 0 35px #00ff66;
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0);}
+}
+
+/* Sections */
+section{
+padding:80px 50px;
+text-align:center;
+}
+
+section h2{
+font-size:40px;
+margin-bottom:20px;
+color:#00ff66;
+text-shadow:0 0 15px #00ff66;
+}
+
+section p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+/* Skills */
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+padding:25px;
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+font-size:22px;
+font-weight:bold;
+transition:0.4s;
+box-shadow:0 0 10px rgba(0,255,102,0.3);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00ff66;
+}
+
+/* Contact */
+.contact p{
+margin:10px 0;
+font-size:20px;
+}
+
+/* Footer */
+footer{
+padding:20px;
+text-align:center;
+background:#000;
+font-size:18px;
+margin-top:200px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+header{
+padding:15px 20px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin:15px 0;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding:140px 20px 50px;
+}
+
+.text h1{
+font-size:38px;
+}
+
+.text h3{
+font-size:22px;
+}
+
+.image img{
+width:250px;
+margin-top:30px;
+}
+
+section h2{
+font-size:32px;
+}
+
+}
+h2{
+    margin-top: 70px;
+}
+
